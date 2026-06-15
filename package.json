@@ -1,0 +1,23 @@
+{
+  "name": "google-news-cli",
+  "version": "1.0.0",
+  "description": "A zero-dependency CLI tool to fetch and read the latest Google News stories, search, and topics.",
+  "main": "news.js",
+  "type": "module",
+  "bin": {
+    "google-news": "./news.js"
+  },
+  "scripts": {
+    "start": "node news.js"
+  },
+  "keywords": [
+    "google",
+    "news",
+    "cli",
+    "rss",
+    "zero-dependency",
+    "interactive"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
